@@ -5,7 +5,7 @@
  * Description: DELETE ME - I'm a deprecated plugin
  * Text Domain: pray4ramadan-porch
  * Domain Path: /languages
- * Version:  0.5
+ * Version:  0.6
  * Author URI: https://github.com/DiscipleTools
  * GitHub Plugin URI: https://github.com/Pray4Movement/pray4ramadan-porch
  * Requires at least: 4.7.0
