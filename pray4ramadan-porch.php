@@ -1,8 +1,8 @@
 <?php
 /**
- * Plugin Name: Pray4Ramadan Porch
+ * Plugin Name: DEPRECATED - Pray4Ramadan Porch
  * Plugin URI: https://github.com/Pray4Movement/pray4ramadan-porch
- * Description: This plugin is replaced by the Prayer Campaigns v2 Plugin
+ * Description: DELETE ME - I'm a deprecated plugin
  * Text Domain: pray4ramadan-porch
  * Domain Path: /languages
  * Version:  0.5
@@ -67,7 +67,7 @@ function p4r_porch() {
 
     return P4_Ramadan_Porch::instance();
 }
-add_action( 'after_setup_theme', 'p4r_porch', 15 );
+//add_action( 'after_setup_theme', 'p4r_porch', 15 );
 
 /**
  * Singleton class for setting up the plugin.
